@@ -40,7 +40,7 @@ design rather than a copy.
 
 Copy `.env.example` to `.env` in the project root, then paste your key:
 
-VITE_TMDB_API_KEY=848f65833a0939ac7d923afccaed1150
+VITE_TMDB_API_KEY=your_key_here
 
 ````
 
